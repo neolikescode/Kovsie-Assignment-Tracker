@@ -146,7 +146,7 @@ namespace FIRSTBYTE_HACKATHON_2026
 
             btnSummary.MouseEnter += BtnSummary_MouseEnter;
             btnSummary.MouseLeave += BtnSummary_MouseLeave;
-            
+
         }
 
         //background color change

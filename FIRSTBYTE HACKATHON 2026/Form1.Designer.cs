@@ -169,7 +169,6 @@
             this.grpInputFormArea.TabIndex = 9;
             this.grpInputFormArea.TabStop = false;
             this.grpInputFormArea.Text = " ";
-            this.grpInputFormArea.Enter += new System.EventHandler(this.grpInputFormArea_Enter);
             // 
             // lblModule
             // 
@@ -288,7 +287,6 @@
             this.btnViewProgress.TabIndex = 17;
             this.btnViewProgress.Text = "View Progress";
             this.btnViewProgress.UseVisualStyleBackColor = true;
-            this.btnViewProgress.Click += new System.EventHandler(this.button1_Click);
             // 
             // btnSummary
             // 
@@ -446,7 +444,6 @@
             this.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.Name = "FrmModuleTracker";
             this.Text = "Module Tracker";
-            this.Load += new System.EventHandler(this.FrmModuleTracker_Load);
             this.grpInputFormArea.ResumeLayout(false);
             this.grpInputFormArea.PerformLayout();
             this.grpMainDisplayArea.ResumeLayout(false);
